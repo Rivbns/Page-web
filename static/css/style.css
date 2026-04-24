@@ -1,0 +1,378 @@
+
+body {
+    background: #ffffff;
+    margin: 0;
+}
+
+.header {
+    background: #2844ca;
+    margin: 0
+}
+
+#title {
+    color: #ffffff;
+    font-size: 54px;
+    margin: 0;
+}
+.shrikhand-regular {
+    font-family: "Shrikhand", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.league-spartan {
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 730;
+    font-style: normal;
+  }
+.montserrat-nav {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 730;
+    font-style: normal;
+    font-size: x-large;
+    color: #ffc864;
+}
+.montserrat-nav:hover {
+    position: relative;
+    bottom: 5px;
+    color: #c58000;
+    transition: color 0.3s ease, bottom 0s ease;
+}
+.img_nav {
+    height: 50px;
+    width: 50px;
+}
+.img_nav:hover {
+    height: 70px;
+    width: 70px;
+    transition: height 0.3s ease, width 0.3s ease, filter 0.3s ease;
+    filter: hue-rotate(0deg) brightness(0.7);
+}
+
+.welcome-section {
+    position: relative;
+    bottom: 60px;
+    background: url("../img/welcomeImage.png") no-repeat center center;
+    background-size: cover;
+    height: 795px;
+}
+
+.separator_welcome {
+    position: relative;
+    bottom: 60px;
+    height: 60px;
+    background-color: #2844ca;
+}
+.separator {
+    height: 60px;
+    background-color: #2844ca;
+    margin: 70px 0;
+}
+.img_container
+{
+    margin-top: 50px;
+}
+
+.img_us{
+    height: 250px;
+    width: 250px;
+}
+.descriptions {
+    color: #2844ca;
+    font-size: 32px;
+}
+.about-us ul{
+    margin-top:70px;
+    margin-left:100px;
+}
+li {
+    color: #2844ca;
+    font-size: 30px;
+    width: 0px;
+}
+.problematic {
+    margin-top: 50px;
+    margin: 0 0px
+}
+.title {
+    color: #2844ca;
+    font-size: 64px;
+    padding: 0 50px;
+    margin-bottom: 50px;
+}
+.img_problematic
+{
+    display: block;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 75px;
+    height: 300px;
+    width: 450px;
+}
+.img_problematic_content
+{
+    height: 450px;
+}
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #ffffff;
+}
+::-webkit-scrollbar-thumb {
+    background: #2844ca;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #ffc864;
+}
+
+.timeline {
+    position: relative;
+    margin-left: 25%;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 25px;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background-color: #2f4bb2;
+}
+
+  /* Item */
+.timeline-item {
+    position: relative;
+    margin-bottom: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.time {
+    position: absolute;
+    left: -28px;
+    background-color: #2f4bb2;
+    color: white;
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+}
+
+  /* Contenido */
+.content {
+    margin-left: 90px;
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #202f5a;
+}
+.content:hover {
+    background-color: #202f5a;
+    padding: 0 50px;
+    border-radius: 10px;
+    color: #a3d500;
+    transition: color 0.5s ease-in-out, background-color 0.6s ease, padding 0.3s ease-in-out;
+}
+.content:hover ~ .time {
+    background-color: #202f5a;
+    color: #a3d500;
+    transition: background-color 0.6s ease, color 0.6s ease;
+}
+.content:hover::before {
+    content: "";
+    position: absolute;
+    left: 25px;
+    top: 70px;
+    width: 6px;
+    height: 100%;
+    background-color: #202f5a;
+    transition: background-color 0.6s ease;
+}
+.content_f {
+    margin-left: 90px;
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #202f5a;
+}
+.content_f:hover {
+    background-color: #202f5a;
+    padding: 0 50px;
+    border-radius: 10px;
+    color: #a3d500;
+    transition: color 0.5s ease-in-out, background-color 0.6s ease, padding 0.3s ease-in-out;
+}
+.content_f:hover ~ .time {
+    background-color: #202f5a;
+    color: #a3d500;
+    transition: background-color 0.6s ease, color 0.6s ease;
+}
+.content h2,.content_f h2 {
+    margin-bottom: 5px;
+    font-weight: 800;
+}
+
+.content p, .content_f p {
+    font-size: large;
+    margin: 0;
+    font-weight: 500;
+}
+
+.reviews {
+    padding: 0px 4%;
+    margin: 0 12%;
+    text-align: center;
+}
+.review {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    margin-bottom: 55px;    
+    border-radius: 2500px 10px 10px 2500px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    text-align: left;
+}
+.review:hover {
+    box-shadow: 8px 8px 25px rgba(0,0,0,0.7);
+    scale: 1.03;
+    transition: box-shadow 0.3s ease, scale 0.3s ease;
+}
+.review img {
+    width: 120px;
+    height: 120px;
+    border-radius: 70%;
+    object-fit: cover;
+    margin: 2%;
+    border: 1px solid #000000;
+}
+.review-content {
+    flex: 1;
+}
+.review-text {
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.review-user {
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:800;
+    font-size: 18px;
+    color: #202f5a;
+    margin-bottom: 0px;
+}
+.name {
+    font-size: 35px;
+    color: #202f5a;
+}
+.stars {
+    font-size: 25px;
+    color: #f7b500;
+}
+.bubble {
+    background-color: #ffcc66;
+    border-radius: 25px;
+    padding: 20px;
+    color: #1e3a8a;
+    font-weight: 600;
+    border: 2px solid #f4a300;
+    box-shadow: 3px 3px 0px #f4a300;
+    font-size: x-large;
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.icon {
+    width: 300px;
+    transition: transform 0.3s ease;
+}
+.icon:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+.investigation_content {
+    margin: 0 50%;
+}
+#sugerencias {
+    padding: 30px 8% 80px 8%;
+    background-color: #FFF7E8;
+}
+#sugerencias h2 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 50px;
+    color: #000000;
+    margin-bottom: 40px;
+    text-align: left;
+}
+#sugerencias-form {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 2000px;
+}
+#sugerencia-input{
+    padding: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+#sugerencia-input::placeholder {
+    color: #999;
+    font-weight: 400;
+    font-size: 24px;
+}
+#sugerencia-input:focus-visible {
+    border-color: #F53B08;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+#sugerencia-form {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 2000px;
+    padding: 50px;
+}
+#sugerencias-form .btn {
+    background-color: #F53B08;
+    color: white;
+    border: none;
+    padding: 20px 30px;
+    border-radius: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    position: relative;
+}
+#sugerencias-form .btn:hover {
+    background-color: #202f5a;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+#sugerencias-form .btn::after {
+    content: '▶';
+    margin-left: 8px;
+    font-size: 24px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 70px;
+}
